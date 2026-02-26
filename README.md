@@ -51,3 +51,6 @@ Here are a few ways you can extend this project:
 - Try different models (e.g., polynomial regression)
 - Save the trained model and use it to predict new house prices
 
+### Preview
+
+<img width="647" height="560" alt="image" src="https://github.com/user-attachments/assets/63c3cba5-f3c7-4d25-be82-ed621e8b7601" />
