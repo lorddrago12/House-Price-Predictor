@@ -6,8 +6,8 @@ import matplotlib.pyplot as plt
 
 # 2. Prepare Small Sample Dataset
 data = {
-    "House_Size": [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5],
-    "Price": [150, 200, 250, 300, 350, 400, 450, 500],
+    "House_Size": [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0],
+    "Price": [150, 200, 250, 300, 350, 400, 450, 500, 550],
 }
 df = pd.DataFrame(data)
 
